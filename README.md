@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📝 Bloco de Notas Simples em Tkinter
 
 Este projeto é um exemplo didático de como criar uma **aplicação de área de trabalho GUI** usando o **Tkinter**, a biblioteca gráfica padrão incluída no Python.  
@@ -35,3 +36,6 @@ O código está organizado em uma classe:
 - `EditorNotas` → herda de `tk.Tk` e concentra toda a lógica da aplicação.
 
 Arquivo principal:
+=======
+# CURSOR-Aplicativo-de-desktop-com-interface-grafica-Tkinter
+>>>>>>> f431a026ed0cd22fb917ab0073fa1d1ee2a2e87d
